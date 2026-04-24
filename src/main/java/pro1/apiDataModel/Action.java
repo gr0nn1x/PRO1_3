@@ -8,4 +8,7 @@ public class Action
     public long studentCount;
     @SerializedName("ucitIdno")
     public long teacherId;
+
+    @SerializedName("denZkr")
+    public String weekday;
 }

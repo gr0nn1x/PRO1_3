@@ -45,4 +45,14 @@ public class WebDataSource implements DataSource {
         var uri=String.format("https://stag-demo.uhk.cz/ws/services/rest2/terminy/getTerminyZkousek?semestr=%s&zkratka=%s&outputFormat=JSON&katedra=%s",semestr, zkratka, katedra);
         return getFromUri(uri);
     }
+
+    @Override
+    public String getKvalifikacniPrace(String rokObhajoby, String katedra) {
+        return "";
+    }
+
+    @Override
+    public String getTerminyZkousek2(String katedra) {
+        return "";
+    }
 }
